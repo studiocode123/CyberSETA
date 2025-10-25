@@ -39,7 +39,9 @@ export default function About() {
             className="max-w-2xl text-sm sm:text-base font-mono text-justify leading-relaxed"
           >
             <p>
-              I'm a Computer Science student specializing in Cybersecurity, blending a passion for tech, design, and building real-world solutions. From developing a vulnerability assessment bot with UiPath and OpenAI, to managing the Cybersecurity Club's website and creating my portfolio at neelshha.com, I love projects that merge innovation with impact. I've led digital strategy as Joint General Secretary of my college's MUN Society and as CIO of Mumbai MUN. Skilled in React, Tailwind CSS, Python, and SQL, I'm driven by curiosity, creativity, and the challenge of turning ideas into meaningful digital experiences. Based in Mumbai, I believe thoughtful technology can change the world — one project at a time.
+              CyberSETA 2025 is a student-led cybersecurity awareness initiative built to change how people think about digital safety. We don’t just talk about threats — we turn them into stories, posts, and experiments that make awareness actually stick.<br />
+              <br />Our mission is to make cybersecurity human again — practical, relatable, and impossible to ignore. From phishing simulations to social-engineering campaigns and bite-sized content, we design experiences that make people think before they click.<br />
+              <br />Born out of academia and driven by curiosity, CyberSETA 2025 bridges classroom learning with real-world impact — one scroll, one quiz, one smart decision at a time.
             </p>
           </motion.div>
         </div>

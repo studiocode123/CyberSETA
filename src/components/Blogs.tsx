@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { useEffect, useState } from "react";
-export default function Work() {
+export default function Blogs() {
   const [isMobile, setIsMobile] = useState(false);
 
   useEffect(() => {
@@ -16,8 +16,8 @@ export default function Work() {
 
   const projects = [
     {
-      title: "Project One",
-      description: "A brief description of Project One, highlighting its main features and the problems it solves. This is a placeholder text.",
+      title: "Anatomy of a Phishing Email",
+      description: "One of the most common tactics hackers use to trick individuals into giving up sensitive information, is phishing emails.",
       image: "https://picsum.photos/seed/project1/400/225",
       technologies: ["React", "TypeScript", "Node.js", "GraphQL"],
     },
@@ -77,7 +77,7 @@ export default function Work() {
 
   return (
     <motion.section
-      id="work"
+      id="blogs"
       className="min-h-screen w-full flex flex-col items-center justify-center bg-neutral-200 dark:bg-black transition-colors py-12 sm:py-8 md:pl-[10%]"
       aria-labelledby="portfolio-title"
       initial="hidden"
@@ -96,7 +96,7 @@ export default function Work() {
           {projects.map((project, index) => (
             <motion.div
               key={index}
-              className="group h-full flex border border-orange-500/20 dark:border-orange-500/20 rounded-xl flex-col p-6  backdrop-blur-sm transition-all duration-300 hover:border-orange-500/50 hover:dark:border-orange-500/30"
+              className="group h-full flex border border-green-500/20 dark:border-green-500/20 rounded-xl flex-col p-6  backdrop-blur-sm transition-all duration-300 hover:border-green-500/50 hover:dark:border-green-500/30"
               initial={{ opacity: 0, y: 40 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.3 }}
@@ -133,7 +133,7 @@ export default function Work() {
                     {project.technologies.map((tech, techIndex) => (
                       <span
                         key={techIndex}
-                        className="text-xs px-2.5 py-1 rounded-full border border-orange-500/20 dark:border-orange-500/20 text-orange-700 dark:text-orange-300"
+                        className="text-xs px-2.5 py-1 rounded-full border border-green-500/20 dark:border-green-500/20 text-green-700 dark:text-green-300"
                       >
                         {tech}
                       </span>

@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 
 export function Loading({ setIsLoading }: { setIsLoading: (loading: boolean) => void }) {
-  const name = 'Neel Shah*';
+  const name = 'CyberSETA*';
   const [currentIndex, setCurrentIndex] = useState(0);
   const [showCursor, setShowCursor] = useState(true);
 
@@ -49,7 +49,7 @@ export function Loading({ setIsLoading }: { setIsLoading: (loading: boolean) => 
                 transition={{ duration: 0.2, ease: 'easeOut' }}
                 className={
                   isAsterisk
-                    ? 'inline-block text-orange-600'
+                    ? 'inline-block text-green-600'
                     : isSpace
                     ? ''
                     : 'inline-block tracking-wider'
@@ -64,7 +64,7 @@ export function Loading({ setIsLoading }: { setIsLoading: (loading: boolean) => 
               key={idx}
               className={
                 isAsterisk
-                  ? 'text-orange-600'
+                  ? 'text-green-600'
                   : isSpace
                   ? ''
                   : 'tracking-wider'

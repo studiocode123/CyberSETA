@@ -2,21 +2,17 @@ import { motion } from 'framer-motion';
 
 export default function Contact() {
   const socialLinks = [
-    {
-      name: 'LinkedIn',
-      href: 'https://www.linkedin.com/in/neelshha',
-    },
-    {
+/*  {
       name: 'GitHub',
       href: 'https://www.github.com/neelshha',
+    }, */
+    {
+      name: 'Linktree',
+      href: 'https://linktr.ee/cyberseta2025',
     },
     {
       name: 'Instagram',
-      href: 'https://www.instagram.com/neelshha/',
-    },
-    {
-      name: 'Email',
-      href: 'mailto:contact@neelshha.com',
+      href: 'https://www.instagram.com/cyberseta2025/',
     },
   ];
 
@@ -40,13 +36,13 @@ export default function Contact() {
           transition={{ duration: 0.8 }}
           className="mb-16"
         >
-          <h2 className="font-gambarino text-4xl sm:text-5xl md:text-6xl text-orange-600 dark:text-orange-600 leading-tight">
-            Let's
+          <h2 className="font-gambarino text-4xl sm:text-5xl md:text-6xl text-green-600 dark:text-green-600 leading-tight">
+            Stay
             <br />
-            Connect
+            Updated
           </h2>
           <p className="mt-4 font-mono text-neutral-600 dark:text-neutral-400 text-sm sm:text-md">
-            Available for collaborations, opportunities, or just a friendly chat.
+            Explore our pages — the only traps here are educational.
           </p>
         </motion.div>
 
@@ -68,8 +64,8 @@ export default function Contact() {
                   <span className="font-gambarino text-2xl sm:text-3xl text-neutral-900 dark:text-white group-hover:text-neutral-600 dark:group-hover:text-neutral-300 transition-colors">
                     {link.name}
                   </span>
-                  <span className="text-sm text-orange-600 dark:text-orange-600">
-                    {link.name === 'Email' ? 'contact@neelshha.com' : '@neelshha'}
+                  <span className="text-sm text-green-600 dark:text-green-600">
+                    @cyberseta2025
                   </span>
                 </div>
                 <div className="absolute bottom-0 left-0 h-[1px] w-0 group-hover:w-full bg-neutral-600 dark:bg-neutral-600 transition-all duration-500" />
@@ -86,11 +82,11 @@ export default function Contact() {
     target="_blank"
     rel="noopener noreferrer"
     aria-label="View Security Headers verification report"
-    className="underline underline-offset-4 hover:text-orange-600 dark:hover:text-orange-600 transition-colors"
+    className="underline underline-offset-4 hover:text-green-600 dark:hover:text-green-600 transition-colors"
   >
     A+ Security Verified
   </a>
-  &nbsp;·&nbsp;Built & secured by Neel Shah&nbsp;·&nbsp;© 2025
+  &nbsp;·&nbsp;CyberSETA&nbsp;·&nbsp;© 2025
 </div>
       </motion.div>
     </section>
