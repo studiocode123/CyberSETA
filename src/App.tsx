@@ -14,7 +14,7 @@ const About      = lazy(() => import('./components/About'));
 const Blogs      = lazy(() => import('./components/Blogs'));
 const Value      = lazy(() => import('./components/Value'));
 const Contact    = lazy(() => import('./components/Contact'));
-const PhishingEmailAnatomy = lazy(() => import('./components/BlogPages/PhishingEmailAnatomy'));
+const ImpersonationScams = lazy(() => import('./components/BlogPages/ImpersonationScams'));
 
 function CaseStudyNavigation() {
   const navigate = useNavigate();
@@ -92,7 +92,7 @@ function AppContent() {
                     </>
                   }
                 />
-                <Route path="/anatomy-of-a-phishing-email" element={<PhishingEmailAnatomy />} />
+                <Route path="/impersonation-scams" element={<ImpersonationScams />} />
               </Routes>
             </main>
           </motion.div>

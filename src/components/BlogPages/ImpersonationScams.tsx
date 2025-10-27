@@ -3,7 +3,7 @@
 import { useEffect } from "react";
 import React from "react";
 
-const PhishingEmailAnatomy: React.FC = () => {
+const ImpersonationScams: React.FC = () => {
   useEffect(() => {
     window.scrollTo({ top: 0, left: 0, behavior: "auto" });
   }, []);
@@ -217,4 +217,4 @@ const PhishingEmailAnatomy: React.FC = () => {
   );
 };
 
-export default PhishingEmailAnatomy;
+export default ImpersonationScams;
