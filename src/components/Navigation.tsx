@@ -1,7 +1,6 @@
 import { useState, useEffect, useRef } from 'react';
 import { Menu, X } from 'lucide-react';
 import { ThemeToggle } from './ThemeToggle';
-import resume from '../assets/resume.pdf';
 import { motion, AnimatePresence } from 'framer-motion';
 
 export default function Navigation() {
@@ -88,18 +87,6 @@ export default function Navigation() {
                     <span>{sec.charAt(0).toUpperCase() + sec.slice(1)}</span>
                   </motion.a>
                 ))}
-                {/* Divider above Resume */}
-                <div className="border-t border-neutral-300 dark:border-neutral-800 pt-4 mt-2 w-full">
-                  <motion.a
-                    href={resume}
-                    download
-                    variants={linkVariants}
-                    onClick={() => setIsMenuOpen(false)}
-                    className="underline decoration-dotted underline-offset-2 text-neutral-500 dark:text-neutral-400 hover:text-green-600 dark:hover:text-green-600 transition-colors text-xl font-gambarino tracking-tight leading-none flex items-center gap-1 pt-2"
-                  >
-                    Resume*
-                  </motion.a>
-                </div>
               </div>
             </motion.div>
           </motion.div>
@@ -130,16 +117,6 @@ export default function Navigation() {
                 {sec.charAt(0).toUpperCase() + sec.slice(1)}
               </motion.a>
             ))}
-            <motion.a
-              initial={{ x: -10, opacity: 0 }}
-              animate={{ x: 0, opacity: 1 }}
-              transition={{ duration: 1, delay: 0.1 }}
-              href={resume}
-              download
-              className="underline decoration-dotted underline-offset-2 text-neutral-500 dark:text-neutral-400 hover:text-green-600 dark:hover:text-green-600 transition-colors text-md font-gambarino tracking-tight leading-none flex items-center gap-1"
-            >
-              Resume*
-            </motion.a>
           </div>
           <motion.div
             initial={{ x: -10, opacity: 0 }}

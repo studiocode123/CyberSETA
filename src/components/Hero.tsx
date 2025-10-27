@@ -14,8 +14,8 @@ export default function Hero() {
         className="flex flex-col items-start justify-center text-left max-w-5xl mx-auto"
       >
         <h1 className="font-gambarino text-[2.8rem] sm:text-6xl md:text-7xl leading-tight text-neutral-900 dark:text-white mb-8">
-          Builds caution<span className="text-green-600">.</span><br />
-          Upgrades instincts<span className="text-green-600">.</span><br />
+          Teaches caution<span className="text-green-600">.</span><br />
+          Builds instincts<span className="text-green-600">.</span><br />
           Makes scammers miserable<span className="text-green-600">.</span><br />
           CyberSETA 2025<span className="text-green-600">.</span>
         </h1>

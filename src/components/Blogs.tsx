@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { useEffect, useState } from "react";
+import { ArrowUpRight } from "lucide-react";
 export default function Blogs() {
   const [isMobile, setIsMobile] = useState(false);
 
@@ -16,41 +17,41 @@ export default function Blogs() {
 
   const projects = [
     {
-      title: "Anatomy of a Phishing Email",
-      description: "One of the most common tactics hackers use to trick individuals into giving up sensitive information, is phishing emails.",
-      image: "https://picsum.photos/seed/project1/400/225",
-      technologies: ["React", "TypeScript", "Node.js", "GraphQL"],
+      title: "Impersonation Scams",
+      description: "Impersonation scams come in various forms, each designed to trick unsuspecting targets into divulging sensitive information or parting with their hard-earned money.",
+      image: "/src/assets/impersonation-scam.png",
+      href: "/anatomy-of-a-phishing-email",
     },
-    {
-      title: "Project Two",
-      description: "A brief description of Project Two, highlighting its main features and the problems it solves. This is a placeholder text.",
+{/*    {
+      title: "Blog Two",
+      description: "A brief description of Blog Two.",
       image: "https://picsum.photos/seed/project2/400/225",
-      technologies: ["Next.js", "Tailwind CSS", "Prisma", "PostgreSQL"],
+      href: "/anatomy-of-a-phishing-email",
     },
     {
-      title: "Project Three",
-      description: "A brief description of Project Three, highlighting its main features and the problems it solves. This is a placeholder text.",
+      title: "Blog Three",
+      description: "A brief description of Blog Three.",
       image: "https://picsum.photos/seed/project3/400/225",
-      technologies: ["Vue", "Firebase", "SCSS"],
+      href: "/anatomy-of-a-phishing-email",
     },
     {
-      title: "Project Four",
-      description: "A brief description of Project Four, highlighting its main features and the problems it solves. This is a placeholder text.",
+      title: "Blog Four",
+      description: "A brief description of Blog Four.",
       image: "https://picsum.photos/seed/project4/400/225",
-      technologies: ["SvelteKit", "TypeScript", "tRPC"],
+      href: "/anatomy-of-a-phishing-email",
     },
     {
-      title: "Project Five",
-      description: "A brief description of Project Five, highlighting its main features and the problems it solves. This is a placeholder text.",
+      title: "Blog Five",
+      description: "A brief description of Blog Five.",
       image: "https://picsum.photos/seed/project5/400/225",
-      technologies: ["Python", "Django", "Docker"],
+      href: "/anatomy-of-a-phishing-email",
     },
     {
-      title: "Project Six",
-      description: "A brief description of Project Six, highlighting its main features and the problems it solves. This is a placeholder text.",
+      title: "Blog Six",
+      description: "A brief description of Blog Six.",
       image: "https://picsum.photos/seed/project6/400/225",
-      technologies: ["HTML", "CSS", "JavaScript"],
-    },
+      href: "/anatomy-of-a-phishing-email",
+    }, */}
   ];
 
   const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
@@ -123,21 +124,20 @@ export default function Blogs() {
                       transition={{ duration: 0.5 }}
                     />
                   </div>
-                  <h3 className="font-gambarino text-[1.45rem] sm:text-2xl font-semibold text-neutral-900 dark:text-white mb-1 leading-tight">
+                  <a href={project.href} className="font-gambarino text-[1.45rem] sm:text-2xl font-semibold text-neutral-900 dark:text-white mb-1 leading-tight">
                     {project.title}
-                  </h3>
+                  </a>
                   <p className="text-neutral-600 dark:text-neutral-400 font-mono text-[1rem] leading-relaxed mb-3">
                     {project.description}
                   </p>
-                  <div className="flex flex-wrap gap-2 mb-2">
-                    {project.technologies.map((tech, techIndex) => (
-                      <span
-                        key={techIndex}
-                        className="text-xs px-2.5 py-1 rounded-full border border-green-500/20 dark:border-green-500/20 text-green-700 dark:text-green-300"
-                      >
-                        {tech}
-                      </span>
-                    ))}
+                  <div className="mt-auto pt-4 flex justify-end">
+                    <a
+                      href={project.href}
+                      aria-label={`Read more about ${project.title}`}
+                      className="inline-flex items-center justify-center w-10 h-10 rounded-full border border-green-500/30 dark:border-green-500/30 text-green-600 dark:text-green-400 transition-colors hover:border-green-500 hover:dark:border-green-500"
+                    >
+                      <ArrowUpRight className="w-5 h-5" />
+                    </a>
                   </div>
                 </div>
               </div>
