@@ -20,37 +20,37 @@ export default function Blogs() {
       title: "Impersonation Scams",
       description: "Impersonation scams come in various forms, each designed to trick unsuspecting targets into divulging sensitive information or parting with their hard-earned money.",
       image: "/src/assets/impersonation-scam.png",
-      href: "/anatomy-of-a-phishing-email",
+      href: "/impersonation-scams",
     },
 {/*    {
       title: "Blog Two",
       description: "A brief description of Blog Two.",
       image: "https://picsum.photos/seed/project2/400/225",
-      href: "/anatomy-of-a-phishing-email",
+      href: "/blog-two",
     },
     {
       title: "Blog Three",
       description: "A brief description of Blog Three.",
       image: "https://picsum.photos/seed/project3/400/225",
-      href: "/anatomy-of-a-phishing-email",
+      href: "/blog-three",
     },
     {
       title: "Blog Four",
       description: "A brief description of Blog Four.",
       image: "https://picsum.photos/seed/project4/400/225",
-      href: "/anatomy-of-a-phishing-email",
+      href: "/blog-four",
     },
     {
       title: "Blog Five",
       description: "A brief description of Blog Five.",
       image: "https://picsum.photos/seed/project5/400/225",
-      href: "/anatomy-of-a-phishing-email",
+      href: "/blog-five",
     },
     {
       title: "Blog Six",
       description: "A brief description of Blog Six.",
       image: "https://picsum.photos/seed/project6/400/225",
-      href: "/anatomy-of-a-phishing-email",
+      href: "/blog-six",
     }, */}
   ];
 
