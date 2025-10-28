@@ -16,25 +16,35 @@ const Value      = lazy(() => import('./components/Value'));
 const Contact    = lazy(() => import('./components/Contact'));
 const ImpersonationScams = lazy(() => import('./components/BlogPages/ImpersonationScams'));
 
-function CaseStudyNavigation() {
+function BlogNavigation() {
   const navigate = useNavigate();
+  const handleBack = () => {
+    if (window.history.length > 1) {
+      navigate(-1);
+    } else {
+      navigate('/');
+    }
+  };
 
   return (
     <>
-      <div className="fixed top-4 left-4 sm:top-8 sm:left-8 z-[101] flex items-center gap-3 bg-neutral-200/70 dark:bg-black/60 backdrop-blur-md rounded-full px-4 py-2 shadow-sm border border-neutral-300/70 dark:border-neutral-800/60">
-        <button
-          onClick={() => navigate('/')}
-          aria-label="Back to home"
-          className="p-1.5 rounded-full text-neutral-700 dark:text-neutral-200 hover:text-green-600 dark:hover:text-green-600 transition-colors"
-        >
-          <ArrowLeft className="w-4 h-4" />
-        </button>
+      <div className="fixed top-4 left-4 sm:top-8 sm:left-8 z-[101] bg-neutral-200/70 dark:bg-black/60 backdrop-blur-md rounded-full px-4 py-2 shadow-sm border border-neutral-300/70 dark:border-neutral-800/60">
         <Link
           to="/"
           className="text-lg font-gambarino text-green-600 dark:text-green-600 hover:text-green-800 dark:hover:text-green-800 transition-colors tracking-tight leading-none"
         >
           <span className="text-xs align-middle">ⓒ</span>yber seta.
         </Link>
+      </div>
+      <div className="fixed top-4 right-4 sm:top-8 sm:right-8 z-[101] bg-neutral-200/70 dark:bg-black/60 backdrop-blur-md rounded-full border border-neutral-300/70 dark:border-neutral-800/60 shadow-sm p-1.5">
+        <button
+          onClick={handleBack}
+          aria-label="Go back"
+          className="inline-flex items-center gap-2 px-3 py-1.5 text-sm font-medium text-neutral-700 dark:text-neutral-200 hover:text-green-600 dark:hover:text-green-500 transition-colors"
+        >
+          <ArrowLeft className="w-4 h-4" />
+          Back
+        </button>
       </div>
       <div className="fixed bottom-4 left-4 sm:bottom-8 sm:left-8 z-[101] bg-neutral-200/70 dark:bg-black/60 backdrop-blur-md rounded-full border border-neutral-300/70 dark:border-neutral-800/60 shadow-sm flex items-center justify-center p-1">
         <ThemeToggle />
@@ -47,22 +57,23 @@ function AppContent() {
   const [isLoading, setIsLoading] = useState(true);
   const [hasLoadedOnce, setHasLoadedOnce] = useState(false);
   const location = useLocation();
-  const isCaseStudyRoute = location.pathname === '/anatomy-of-a-phishing-email';
+  const blogRoutes = new Set(['/impersonation-scams', '/anatomy-of-a-phishing-email']);
+  const isBlogRoute = blogRoutes.has(location.pathname);
 
   useEffect(() => {
     if (!isLoading) setHasLoadedOnce(true);
   }, [isLoading]);
 
   useEffect(() => {
-    if (isCaseStudyRoute && isLoading) {
+    if (isBlogRoute && isLoading) {
       setIsLoading(false);
     }
-  }, [isCaseStudyRoute, isLoading, setIsLoading]);
+  }, [isBlogRoute, isLoading, setIsLoading]);
 
   return (
     <div className="min-h-screen bg-neutral-200 dark:bg-black transition-colors relative z-0">
       <AnimatePresence mode="wait">
-        {isLoading && !hasLoadedOnce && !isCaseStudyRoute && (
+        {isLoading && !hasLoadedOnce && !isBlogRoute && (
           <Loading setIsLoading={setIsLoading} />
         )}
       </AnimatePresence>
@@ -76,7 +87,7 @@ function AppContent() {
             transition={{ duration: 0.3 }}
             className="pb-safe-bottom"
           >
-            {isCaseStudyRoute ? <CaseStudyNavigation /> : <Navigation />}
+            {isBlogRoute ? <BlogNavigation /> : <Navigation />}
             <main>
               <Routes>
                 <Route
