@@ -16,7 +16,7 @@ const ImpersonationScams: React.FC = () => {
         <header className="mb-8 flex flex-col gap-2 sm:flex-row items-start sm:items-center justify-between text-left sm:text-inherit">
           <div className="flex flex-col gap-2 xs:flex-row xs:items-center xs:justify-between w-full">
             <h1 className="inline-flex items-center gap-1 group text-5xl sm:text-6xl text-neutral-900 dark:text-neutral-100">
-              Impersonation Scams
+              Impersonation Scams: Understanding the Threat
             </h1>
             <p className="text-base xs:text-sm max-w-xs font-normal leading-tight text-neutral-600 dark:text-neutral-400 transition-colors">
               Why are they so dangerous?
