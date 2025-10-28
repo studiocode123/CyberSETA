@@ -137,7 +137,7 @@ export default function Navigation() {
         className="lg:hidden fixed top-0 left-0 right-0 z-[101] flex items-center justify-between px-6 py-4 bg-gradient-to-b from-neutral-200 to-transparent dark:from-black dark:to-transparent"
       >
         <a href="#intro" className="text-xl font-gambarino text-green-600 dark:text-green-600 hover:text-green-800 dark:hover:text-green-800 transition-colors tracking-tight leading-none">
-          N.
+          <span className='text-sm'>ⓒ</span>yber seta.
         </a>
         <div className="flex items-center space-x-4">
           <ThemeToggle />
