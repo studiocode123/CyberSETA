@@ -22,12 +22,13 @@ export default function Blogs() {
       image: "/src/assets/impersonation-scam.png",
       href: "/impersonation-scams",
     },
-{/*    {
-      title: "Blog Two",
-      description: "A brief description of Blog Two.",
-      image: "https://picsum.photos/seed/project2/400/225",
-      href: "/blog-two",
+    {
+      title: "Homograph Attacks",
+      description: "A homograph attack is a type of cybersecurity threat where a malicious website or domain name is made to look identical to a legitimate one.",
+      image: "/src/assets/homograph-attack.png",
+      href: "/homograph-attacks",
     },
+    {/*    
     {
       title: "Blog Three",
       description: "A brief description of Blog Three.",

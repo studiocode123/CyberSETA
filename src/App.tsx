@@ -15,6 +15,7 @@ const Blogs      = lazy(() => import('./components/Blogs'));
 const Value      = lazy(() => import('./components/Value'));
 const Contact    = lazy(() => import('./components/Contact'));
 const ImpersonationScams = lazy(() => import('./components/BlogPages/ImpersonationScams'));
+const HomographAttack = lazy(() => import('./components/BlogPages/HomographAttack'));
 
 function BlogNavigation() {
   const navigate = useNavigate();
@@ -104,6 +105,7 @@ function AppContent() {
                   }
                 />
                 <Route path="/impersonation-scams" element={<ImpersonationScams />} />
+                <Route path="/homograph-attacks" element={<HomographAttack />} />
               </Routes>
             </main>
           </motion.div>
