@@ -58,7 +58,7 @@ function AppContent() {
   const [isLoading, setIsLoading] = useState(true);
   const [hasLoadedOnce, setHasLoadedOnce] = useState(false);
   const location = useLocation();
-  const blogRoutes = new Set(['/impersonation-scams', '/anatomy-of-a-phishing-email']);
+  const blogRoutes = new Set(['/impersonation-scams', '/anatomy-of-a-phishing-email', '/homograph-attacks']);
   const isBlogRoute = blogRoutes.has(location.pathname);
 
   useEffect(() => {
